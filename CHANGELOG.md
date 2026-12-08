@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.0.10](https://github.com/defenseunicorns/pepr/compare/v2.0.9...v2.0.10) (2026-12-08)
+
+
+### Dependencies
+
+* **deps-dev:** bump the development-dependencies group across 1 directory with 6 updates ([#3504](https://github.com/defenseunicorns/pepr/issues/3504)) ([4526c56](https://github.com/defenseunicorns/pepr/commit/4526c5623d70faa575bc952f35d45f3ef1ed1931))
+* **deps:** bump the production-dependencies group with 2 updates ([#3503](https://github.com/defenseunicorns/pepr/issues/3503)) ([d95af6c](https://github.com/defenseunicorns/pepr/commit/d95af6c2a2d5f2e6de0aa3a38fcef9056c9415c6))
+* **docker:** bump defenseunicorns.com/node in / ([#3498](https://github.com/defenseunicorns/pepr/issues/3498)) ([68fd9aa](https://github.com/defenseunicorns/pepr/commit/68fd9aa9378a2c9d9230e9d5ab1743f1afa3436b))
+
 ## [2.0.9](https://github.com/defenseunicorns/pepr/compare/v2.0.8...v2.0.9) (2026-12-03)
 
 
